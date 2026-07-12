@@ -26,6 +26,11 @@ jobs:
           echo "Running lint..."
           npm run lint
 
+      - name: Run tests
+        run: |
+          echo "Running tests..."
+          npm test
+
       - name: Run build
         run: |
           echo "Building project..."
